@@ -1,23 +1,23 @@
-post register
-![alt text](image.png)
+### 1. POST Register
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/7b548bee-e55b-4796-acd8-da01a94c319a" />
 
-post login
-![alt text](image-1.png)
+### 2. POST Login
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/18984917-2d89-471e-8b41-d3d7e82f8ddb" />
 
-post authorization (bearer token)
-![alt text](image-2.png)
+### 3. Authorization (Bearer Token)
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/bbb07edd-a3f9-48e1-8acb-fffde612df6d" />
 
-post komik
-![alt text](image-3.png)
+### 4. POST Create Komik
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/d31a064f-ead7-40ed-a75c-9fac5f7f3066" />
 
-get all
-![alt text](image-6.png)
+### 5. GET All Komik
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/dcce80a9-c00a-4333-a734-86da2af849a0" />
 
-get by id
-![alt text](image-7.png)
+### 6. GET Komik By ID
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/8552ee53-b9ee-4bd9-92bb-9ab4f5fe03d8" />
 
-put updated 1
-![alt text](image-4.png)
+### 7. PUT Update Komik
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/e44bc15e-8a03-445c-bbbb-7f71ccd93ada" />
 
-delete
-![alt text](image-5.png)
+### 8. DELETE Komik
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/aba87b2a-0f3f-4961-b19b-f3b0518a2bef" />
